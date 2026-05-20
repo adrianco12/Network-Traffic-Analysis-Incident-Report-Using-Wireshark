@@ -15,7 +15,7 @@ This project involved analyzing a packet capture (PCAP) file using Wireshark to 
 1. [PCAP File](OlivetIDS_Capture.pcap)
 2. [Analysis Notes](Analysis-Notes.pdf)
 3. [Preliminary Report](Preliminary-Report.pdf)
-4. [Security Incident Report](Security-Incident_Report.pdf)
+4. [Security Incident Report](Security-Incident-Report.pdf)
 
 ## Tools & Technologies
 - Wireshark
@@ -38,7 +38,7 @@ This project involved analyzing a packet capture (PCAP) file using Wireshark to 
 - Confirmed HTTP service exposure on port 80
 - Determined attacker behavior was likely automated or script-driven
 
-## Security Recommendations: [View Security Incident Report](Security-Incident_Report.pdf)
+## Security Recommendations: [View Security Incident Report](Security-Incident-Report.pdf)
 - Migrate insecure HTTP services to HTTPS using SSL/TLS
 - Configure firewalls to drop suspicious packets instead of rejecting them
 - Implement rate limiting and intrusion detection signatures
