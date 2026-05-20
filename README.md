@@ -12,10 +12,10 @@ This project involved analyzing a packet capture (PCAP) file using Wireshark to 
 - Develop a professional incident response report with mitigation recommendations
 
 ## Table of Contents
-1. PCAP File
-2. Analysis Notes
-3. Preliminary Report
-4. Security Incident Report  
+1. [PCAP File](OlivetIDS_Capture.pcap)
+2. [Analysis Notes](Analysis-Notes.pdf)
+3. [Preliminary Report](Preliminary-Report.pdf)
+4. [Security Incident Report](Security-Incident_Report.pdf)
 
 ## Tools & Technologies
 - Wireshark
@@ -25,7 +25,7 @@ This project involved analyzing a packet capture (PCAP) file using Wireshark to 
 - Scapy (referenced during analysis)
 - HTTP/DNS Protocol Analysis
 
-## Key Findings [View Preliminary Report](Preliminary-Report.pdf)
+## Key Findings: [View Preliminary Report](Preliminary-Report.pdf)
 - Identified reconnaissance activity targeting an internal server
 - Detected ICMP probe packets containing suspicious payload strings such as `probe` and `recon-ping`
 - Observed rapid TCP SYN scanning across multiple common ports
@@ -38,7 +38,7 @@ This project involved analyzing a packet capture (PCAP) file using Wireshark to 
 - Confirmed HTTP service exposure on port 80
 - Determined attacker behavior was likely automated or script-driven
 
-## Security Recommendations [View Security Incident Report](Security-Incident_Report.pdf)
+## Security Recommendations: [View Security Incident Report](Security-Incident_Report.pdf)
 - Migrate insecure HTTP services to HTTPS using SSL/TLS
 - Configure firewalls to drop suspicious packets instead of rejecting them
 - Implement rate limiting and intrusion detection signatures
